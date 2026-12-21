@@ -1,0 +1,311 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Online Job Application Portal</title>
+</head>
+<body>
+
+    <h1>Online Job Application Portal</h1>
+    <p>Apply for your dream job!</p>
+
+    <hr>
+
+    <form action="#" method="post" enctype="multipart/form-data">
+
+        <!-- 1. Personal Information -->
+
+        <fieldset>
+            <legend>1. Personal Information</legend>
+
+            <label>Full Name:</label>
+            <input type="text" name="fullname"
+                   placeholder="Enter your full name">
+            <br><br>
+
+            <label>Create Password:</label>
+            <input type="password" name="password">
+            <br><br>
+
+            <label>Email Address:</label>
+            <input type="email" name="email"
+                   placeholder="example@gmail.com">
+            <br><br>
+
+            <label>Mobile Number:</label>
+            <input type="tel" name="mobile"
+                   placeholder="10-digit mobile number">
+            <br><br>
+
+            <label>Age:</label>
+            <input type="number" name="age" min="18" max="60">
+            <br><br>
+
+            <label>Date of Birth:</label>
+            <input type="date" name="dob">
+            <br><br>
+
+            <p>Gender:</p>
+
+            <input type="radio" name="gender" value="Male">
+            Male
+
+            <input type="radio" name="gender" value="Female">
+            Female
+
+            <input type="radio" name="gender" value="Other">
+            Other
+
+            <br><br>
+
+            <label>Current Address:</label>
+            <br>
+            <textarea name="address" rows="4" cols="35"
+                placeholder="Enter your address"></textarea>
+
+            <br><br>
+
+            <label>Profile Photograph:</label>
+            <input type="file" name="photo" accept="image/*">
+            <br><br>
+
+            <label>Portfolio Website:</label>
+            <input type="url" name="portfolio"
+                   placeholder="https://example.com">
+
+        </fieldset>
+
+        <br><br>
+
+        <!-- 2. Educational Background -->
+
+        <fieldset>
+            <legend>2. Educational Background</legend>
+
+            <label>Highest Qualification:</label>
+
+            <select name="qualification">
+                <option value="">-- Select Qualification --</option>
+                <option>10th</option>
+                <option>12th</option>
+                <option>Diploma</option>
+                <option>Graduation</option>
+                <option>Post Graduation</option>
+            </select>
+
+            <br><br>
+
+            <label>College Name:</label>
+            <input type="text" name="college"
+                   placeholder="Enter college name">
+
+            <br><br>
+
+            <label>Graduation Month:</label>
+            <input type="month" name="graduation_month">
+
+            <br><br>
+
+            <label>Preferred Internship Week:</label>
+            <input type="week" name="internship_week">
+
+            <br><br>
+
+            <label>Graduation Year:</label>
+            <input type="number" name="graduation_year">
+
+            <br><br>
+
+            <p>Certifications Completed:</p>
+
+            <input type="checkbox" name="certification"
+                   value="Java"> Java
+
+            <input type="checkbox" name="certification"
+                   value="Python"> Python
+
+            <input type="checkbox" name="certification"
+                   value="Web Development"> Web Development
+
+            <br><br>
+
+            <label>Preferred Interview Date:</label>
+            <input type="date" name="interview_date">
+
+        </fieldset>
+
+        <br><br>
+
+        <!-- 3. Job Preferences -->
+
+        <fieldset>
+            <legend>3. Job Preferences</legend>
+
+            <label>Search Job Role:</label>
+            <input type="search" name="search"
+                   placeholder="Search job positions">
+
+            <br><br>
+
+            <label>Select Job Role:</label>
+
+            <select name="job_role">
+                <option value="">-- Select Job Role --</option>
+                <option>Software Developer</option>
+                <option>Web Developer</option>
+                <option>Data Analyst</option>
+                <option>Java Developer</option>
+                <option>AI Engineer</option>
+            </select>
+
+            <br><br>
+
+            <p>Employment Type:</p>
+
+            <input type="radio" name="employment"
+                   value="Full Time"> Full Time
+
+            <input type="radio" name="employment"
+                   value="Part Time"> Part Time
+
+            <input type="radio" name="employment"
+                   value="Internship"> Internship
+
+            <br><br>
+
+            <label>Expected Monthly Salary (INR):</label>
+            <input type="number" name="salary">
+
+            <br><br>
+
+            <label>Preferred Interview Time:</label>
+            <input type="time" name="interview_time">
+
+            <br><br>
+
+            <label>Preferred Theme Color:</label>
+            <input type="color" name="theme_color">
+
+            <br><br>
+
+            <label>Coding Confidence (0-10):</label>
+            <input type="range" name="confidence"
+                   min="0" max="10">
+
+            <br><br>
+
+            <label>LinkedIn Profile:</label>
+            <input type="url" name="linkedin"
+                   placeholder="https://linkedin.com">
+
+        </fieldset>
+
+        <br><br>
+
+        <!-- 4. Technical Skills and Experience -->
+
+        <fieldset>
+            <legend>4. Technical Skills and Experience</legend>
+
+            <label>Years of Experience:</label>
+            <input type="number" name="experience"
+                   min="0" max="50" value="0">
+
+            <br><br>
+
+            <label>Preferred Technology:</label>
+            <input type="text" name="technology">
+
+            <br><br>
+
+            <label>Technical Skills:</label>
+            <br>
+
+            <select name="skills" multiple size="5">
+                <option>HTML</option>
+                <option>CSS</option>
+                <option>JavaScript</option>
+                <option>Java</option>
+                <option>Python</option>
+                <option>SQL</option>
+                <option>C++</option>
+            </select>
+
+            <p>
+                Use Ctrl (Windows) or Command (Mac)
+                to select multiple skills.
+            </p>
+
+            <label>Upload Resume (PDF only):</label>
+            <input type="file" name="resume"
+                   accept=".pdf">
+
+            <br><br>
+
+            <label>Upload Certificates:</label>
+            <input type="file" name="certificates"
+                   accept=".pdf" multiple>
+
+            <br><br>
+
+            <label>Why should we hire you?</label>
+            <br>
+
+            <textarea name="reason" rows="5" cols="40"
+                placeholder="Describe your skills and strengths"></textarea>
+
+        </fieldset>
+
+        <br><br>
+
+        <!-- 5. Skill Assessment and Application Status -->
+
+        <fieldset>
+            <legend>5. Skill Assessment and Application Status</legend>
+
+            <p>HTML Skill Level:</p>
+
+            <meter min="0" max="100"
+                   value="75">75%</meter>
+
+            <br><br>
+
+            <label>Application Completion:</label>
+
+            <progress value="80" max="100">
+                80%
+            </progress>
+
+            <br><br>
+
+            <p>Application Status: Ready for submission</p>
+
+            <input type="checkbox" name="confirmation"
+                   required>
+
+            I confirm that the information provided is correct.
+
+        </fieldset>
+
+        <br>
+
+        <!-- Form Buttons -->
+
+        <input type="submit" value="Submit Application">
+
+        <input type="reset" value="Reset Form">
+
+        <input type="button" value="Help">
+
+        <input type="button" value="Preview Application">
+
+    </form>
+
+    <hr>
+
+    <h3>Thank You for Applying!</h3>
+
+</body>
+</html>
+    
