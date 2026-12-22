@@ -1,0 +1,36 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: black;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+main {
+    width: 100%;
+}
+
+.profile {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+
+    padding: 5px;
+
+    height: 80px;
+
+    border-bottom: 1px solid white;
+}
+
+.profile img {
+    width: 36px;
+    height: 38px;
+}
+
+.profile p {
+    font-size: 13px;
+    margin-top: 3px;
+}
