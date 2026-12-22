@@ -1,0 +1,119 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: white;
+    color: #333;
+    padding: 12px;
+}
+
+header {
+    text-align: center;
+    padding: 30px;
+}
+
+header h1 {
+    color: navy;
+    font-size: 28px;
+    margin-bottom: 12px;
+}
+
+header p {
+    color: gray;
+    font-size: 14px;
+}
+
+.Popular {
+    border: 2px solid steelblue;
+    padding: 15px;
+    margin-top: 20px;
+}
+
+.Popular h2 {
+    text-align: center;
+    color: darkgreen;
+    margin-bottom: 25px;
+    text-decoration: underline;
+}
+
+.Popular article {
+    background-color: skyblue;
+    width: 32%;
+    padding: 15px;
+    margin-bottom: 15px;
+    border-radius: 12px;
+}
+
+.Popular article h3 {
+    color: darkgreen;
+    margin-bottom: 10px;
+}
+
+.Popular article p {
+    color: #555;
+    font-size: 13px;
+    margin-bottom: 12px;
+    line-height: 1.5;
+}
+
+.Popular article ul {
+    padding-left: 20px;
+    margin-top: 8px;
+}
+
+.Popular article li {
+    color: darkred;
+    font-size: 13px;
+    margin-bottom: 5px;
+}
+
+.Travel {
+    margin-top: 25px;
+}
+
+.Travel h2 {
+    color: darkgreen;
+    margin-bottom: 15px;
+}
+
+.Travel p {
+    font-size: 13px;
+    margin-bottom: 10px;
+}
+
+.Travel strong {
+    color: darkgreen;
+}
+
+.Featured {
+    margin-top: 35px;
+}
+
+.Featured h2 {
+    color: darkgreen;
+    margin-bottom: 25px;
+}
+
+.Featured p {
+    text-align: center;
+    color: darkred;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+
+/* FOOTER */
+footer {
+    margin-top: 40px;
+    padding: 15px 0;
+    font-size: 12px;
+    color: gray;
+}
+
+footer p strong {
+    color: rgb(5, 5, 161);
+}
