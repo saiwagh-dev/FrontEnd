@@ -372,4 +372,184 @@ body {
     border-radius: 8px;
 }
 
+/* =========================================
+   7. CONTACT SECTION
+========================================= */
+
+.contact-section {
+    padding: 60px 0;
+    background-color: #F8F9FC;
+}
+
+/* Two-column contact layout */
+.contact-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+    align-items: start;
+}
+
+.contact-info h2 {
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+.contact-info > p {
+    color: #666;
+    line-height: 1.6;
+    margin-bottom: 25px;
+}
+
+/* Email, phone and location */
+.contact-item {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.contact-item span {
+    background-color: #E8E8FA;
+    padding: 15px;
+    border-radius: 10px;
+    color: #004AC6;
+}
+
+.contact-item small {
+    color: #777;
+}
+
+.contact-item p {
+    margin-top: 3px;
+}
+
+
+/* Contact form */
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    padding: 30px;
+    border: 1px solid #ddd;
+    border-radius: 12px;
+    background-color: white;
+}
+
+.contact-form label {
+    margin-bottom: 8px;
+}
+
+.contact-form input,
+.contact-form textarea {
+    padding: 14px;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    background-color: #F8F8FC;
+    margin-bottom: 20px;
+    font-family: inherit;
+}
+
+.contact-form textarea {
+    height: 110px;
+    resize: vertical;
+}
+
+.contact-form button {
+    padding: 15px;
+    border: none;
+    border-radius: 10px;
+    background-color: #004AC6;
+    color: white;
+    cursor: pointer;
+}
+
+/* =========================================
+   8. FOOTER
+========================================= */
+
+.footer {
+    padding: 30px 0;
+    background-color: #F3F3FE;
+    border-top: 1px solid #ddd;
+}
+
+/* Brand left and links right */
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.footer h3 {
+    color: #004AC6;
+    font-size: 22px;
+    margin-bottom: 8px;
+}
+
+.footer p {
+    color: #666;
+}
+
+.footer-links {
+    display: flex;
+    gap: 25px;
+}
+
+.footer-links a {
+    text-decoration: none;
+    color: #444;
+    font-size: 14px;
+}
+
+
+/* =========================================
+   9. RESPONSIVE DESIGN
+========================================= */
+
+/* Tablet and smaller screens */
+@media (max-width: 768px) {
+
+    .navbar {
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .anchor-nav {
+        gap: 15px;
+        flex-wrap: wrap;
+    }
+
+    .home-content {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .btns2,
+    .social-media {
+        justify-content: center;
+    }
+
+    .about-stats {
+        grid-template-columns: 1fr;
+    }
+
+    .skills-container {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .projects-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .contact-content {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .footer-content {
+        flex-direction: column;
+        gap: 20px;
+        text-align: center;
+    }
+}
+
 
