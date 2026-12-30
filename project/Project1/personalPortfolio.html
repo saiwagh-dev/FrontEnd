@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal Portfolio</title>
+
+    <link rel="stylesheet" href="personalPortfolio.css">
+</head>
+
+<body>
+    <!-- ================= HEADER / NAVBAR ================= -->
+
+    <header id="header-bar">
+
+        <!-- Inner container keeps equal left and right spacing -->
+        <div class="container navbar">
+
+            <h2 id="header-name">DevPortfolio</h2>
+
+            <!-- Navigation links connect to different sections -->
+            <nav class="anchor-nav">
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#skills">Skills</a>
+                <a href="#projects">Projects</a>
+                <a href="#contact">Contact</a>
+            </nav>
+
+            <!-- Resume download -->
+            <a href="assets/resume.pdf" download class="resume-link">
+                Resume
+            </a>
+
+        </div>
+
+    </header>
+
+
+    <main>
+
+        <!-- ================= HOME SECTION ================= -->
+
+        <section class="home-section" id="home">
+
+            <div class="container home-content">
+
+                <!-- Left side introduction -->
+                <div class="main-info">
+
+                    <span id="greetings">HELLO, I'M</span>
+
+                    <h1 id="name">Abhijeet Kumar</h1>
+
+                    <p class="description">
+                        A passionate Full Stack Developer student at
+                        <span id="c2w">Core2Web</span>,
+                        dedicated to building clean and functional
+                        web applications.
+                    </p>
+
+                    <!-- Main action buttons -->
+                    <div class="btns2">
+
+                        <a href="#projects" class="primary-btn">
+                            View Projects
+                        </a>
+
+                        <a href="assets/resume.pdf" download class="secondary-btn">
+                            Download Resume
+                        </a>
+
+                    </div>
+
+                    <!-- Social media links -->
+                    <div class="social-media">
+
+                        <a href="#" aria-label="Facebook">
+                            <img src="assets/facebook.svg" alt="">
+                        </a>
+
+                        <a href="#" aria-label="LinkedIn">
+                            <img src="assets/linkedin.svg" alt="">
+                        </a>
+
+                        <a href="#" aria-label="Instagram">
+                            <img src="assets/instagram.svg" alt="">
+                        </a>
+
+                        <a href="#" aria-label="Behance">
+                            <img src="assets/Be.svg" alt="">
+                        </a>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Right side profile image -->
+                <div class="home-image">
+
+                    <img
+                        src="assets/portfolio-image.png"
+                        alt="Developer sitting at a desk"
+                        id="portfolio-image"
+                    >
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= ABOUT SECTION ================= -->
+
+        <section class="about-section" id="about">
+
+            <div class="container">
+
+                <h2>About Me</h2>
+
+                <!-- Small blue underline below heading -->
+                <div class="about-underline"></div>
+
+                <p>
+                    My journey into technology began with a curiosity
+                    for how things work under the hood. Currently,
+                    I am honing my technical skills as a student at
+                    Core2Web, where I immerse myself in the
+                    fundamentals of software engineering every day.
+                </p>
+
+                <p>
+                    I focus on building robust and scalable web
+                    applications that solve real-world problems.
+                    My education has provided me with a strong
+                    foundation in logical thinking and
+                    problem-solving.
+                </p>
+
+                <p>
+                    My ultimate goal is to evolve into a skilled
+                    software developer, leading innovative projects
+                    and contributing to the global developer community.
+                </p>
+
+
+                <!-- Statistics cards -->
+                <div class="about-stats">
+
+                    <div class="stat-card">
+                        <h3>2 Y.</h3>
+                        <p>Experience</p>
+                    </div>
+
+                    <div class="stat-card">
+                        <h3>250+</h3>
+                        <p>Projects Completed</p>
+                    </div>
+
+                    <div class="stat-card">
+                        <h3>58</h3>
+                        <p>Happy Clients</p>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- ================= SKILLS SECTION ================= -->
+
+        <section class="skills-section" id="skills">
+
+            <div class="container">
+
+                <h2>Technical Skills</h2>
+
+                <p class="skills-description">
+                    These are the core technologies I use to bring
+                    ideas to life in the digital world.
+                </p>
+
+
+                <!-- Grid containing skill cards -->
+                <div class="skills-container">
+
+                    <div class="skill-card">
+                        <img src="assets/html.png" alt="HTML">
+                        <p>HTML</p>
+                    </div>
+
+                    <div class="skill-card">
+                        <img src="assets/css.png" alt="CSS">
+                        <p>CSS</p>
+                    </div>
+
+                    <div class="skill-card">
+                        <img src="assets/javascript.png" alt="JavaScript">
+                        <p>JavaScript</p>
+                    </div>
+
+                    <div class="skill-card">
+                        <img src="assets/react.png" alt="React">
+                        <p>React</p>
+                    </div>
+
+                    <div class="skill-card">
+                        <img src="assets/git.png" alt="Git">
+                        <p>Git</p>
+                    </div>
+
+                    <div class="skill-card">
+                        <img src="assets/github.png" alt="GitHub">
+                        <p>GitHub</p>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- ================= PROJECTS SECTION ================= -->
+
+        <section class="projects-section" id="projects">
+
+            <div class="container">
+
+                <!-- Heading and Explore All link -->
+                <div class="projects-header">
+
+                    <div>
+                        <h2>Featured Projects</h2>
+
+                        <p>
+                            A selection of my recent work as a developer student.
+                        </p>
+                    </div>
+
+                    <a href="#">Explore All →</a>
+
+                </div>
+
+
+                <!-- Project cards grid -->
+                <div class="projects-container">
+
+
+                    <!-- Project 1 -->
+                    <div class="project-card">
+
+                        <img
+                            src="assets/weather-app.png"
+                            alt="Weather application preview"
+                        >
+
+                        <div class="project-info">
+
+                            <h3>Weather App</h3>
+
+                            <p>
+                                A real-time weather forecasting tool
+                                using OpenWeather API with detailed
+                                weather updates.
+                            </p>
+
+                            <div class="project-tags">
+                                <span>React</span>
+                                <span>Tailwind</span>
+                            </div>
+
+                            <a href="#" class="project-btn">
+                                View Project
+                            </a>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- Project 2 -->
+                    <div class="project-card">
+
+                        <img
+                            src="assets/task-manager.png"
+                            alt="Task manager application preview"
+                        >
+
+                        <div class="project-info">
+
+                            <h3>Task Manager</h3>
+
+                            <p>
+                                A comprehensive productivity
+                                application with task management
+                                features.
+                            </p>
+
+                            <div class="project-tags">
+                                <span>JavaScript</span>
+                                <span>CSS3</span>
+                            </div>
+
+                            <a href="#" class="project-btn">
+                                View Project
+                            </a>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- Project 3 -->
+                    <div class="project-card">
+
+                        <img
+                            src="assets/code-snippethub.png"
+                            alt="Code snippet editor preview"
+                        >
+
+                        <div class="project-info">
+
+                            <h3>Code Snippet Hub</h3>
+
+                            <p>
+                                A platform for developers to save
+                                and share reusable code fragments.
+                            </p>
+
+                            <div class="project-tags">
+                                <span>Node.js</span>
+                                <span>React</span>
+                            </div>
+
+                            <a href="#" class="project-btn">
+                                View Project
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+    </main>
+</body>
+</html>
